@@ -7,9 +7,15 @@ print("Daftar hasil UAS Keamanan Informasi")
 for n in nilai:
     print(n)
     
+
+print("Statistik Nilai ")
+print("Rata-rata:", np.mean(nilai))
+print("Nilai tertinggi:", np.max(nilai))
+print("Nilai terendah:", np.min(nilai))
+print("Standar deviasi:", np.std(nilai))
+
 pilih_nilai=random.choice(nilai)
 print("\nNilai kamu adalah:", pilih_nilai)
-
 
 if pilih_nilai >=80:
     print("A")
@@ -18,8 +24,3 @@ elif pilih_nilai >=60 and pilih_nilai <80:
 else :
     print("C")
     
-    print("\n=== Statistik Nilai ===")
-print("Rata-rata:", np.mean(nilai))
-print("Nilai tertinggi:", np.max(nilai))
-print("Nilai terendah:", np.min(nilai))
-print("Standar deviasi:", np.std(nilai))
